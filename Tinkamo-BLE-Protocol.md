@@ -25,3 +25,7 @@ Version 2.9.20180320 (English)
 ![](https://github.com/NYUMusEdLab/tinkaMOD/blob/master/Motor%20Sample%20Data.png)
 
 ### Servo Module
+![](https://github.com/NYUMusEdLab/tinkaMOD/blob/master/Servo%20Protocol%20Data%20Format.png)
+
+**Sample Data**: Pivot Servo to 90 Degree - 5AAB090000020600005A
+![](https://github.com/NYUMusEdLab/tinkaMOD/blob/master/Servo%20Sample%20Data.png)
